@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>月と水飴 — n-buna × ヨルシカ 歌詞集</title>
+<meta name="description" content="拿不拿（n-buna）三张术力口专辑与夜鹿（ヨルシカ）全部专辑的汉字注音歌词 + 中文翻译，按专辑分类，支持搜索与隐藏翻译。">
+<meta name="theme-color" content="#05081a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a102c'/%3E%3Ccircle cx='40' cy='26' r='16' fill='%23f0d9a0'/%3E%3Ccircle cx='33' cy='21' r='14' fill='%230a102c' opacity='.35'/%3E%3Cpath d='M8 50 Q32 42 56 50' stroke='%238fd3e8' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <a class="logo" href="#/" aria-label="返回首页">
+    <span class="logo-main">月と水飴</span>
+    <span class="logo-sub">N-BUNA × YORUSHIKA</span>
+  </a>
+  <div class="header-spacer"></div>
+  <button class="hbtn" id="btn-search" aria-label="搜索">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    <span class="btn-label">搜索</span>
+  </button>
+  <button class="hbtn" id="btn-zh" data-toggle-zh aria-pressed="true" aria-label="切换翻译显示">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h8M8 3v2c0 4-2 7-5 9M6 9c1 3 3 5 6 6"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg>
+    <span class="btn-label">翻译 开</span>
+  </button>
+</header>
+<div class="progress-bar" id="progress"></div>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <div class="f-title">月と水飴 — 歌詞集</div>
+    <p>歌词版权归原作者（n-buna / ヨルシカ / UNIVERSAL MUSIC 等）所有，本站仅作个人学习与交流，请勿商用。<br>
+    日文歌词来源：ヨルシカ公式サイト LYRICS（官方）与 UtaTen（注音）；中文翻译为 AI 辅助翻译，仅供参考，欢迎指正。<br>
+    原曲播放来自哔哩哔哩（网友上传 / 官方MV转载），仅支持在线试听；版权均归原权利人。<br>
+    快捷键：<b>/</b> 搜索 · <b>T</b> 切换翻译 · <b>Esc</b> 关闭搜索</p>
+  </div>
+</footer>
+
+<div class="search-overlay" id="search-overlay" role="dialog" aria-label="搜索歌词">
+  <div class="search-box">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="search-input" type="search" placeholder="搜索歌名 / 假名 / 中文 / 歌词…" autocomplete="off">
+      <button class="search-close" id="search-close">ESC</button>
+    </div>
+    <div class="search-hint">可搜日文歌名、假名读音、中文译名，或任意一句歌词（日文 / 中文）</div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+</div>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
